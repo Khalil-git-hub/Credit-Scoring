@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/HP/Desktop/Dossier bureau/Cours/Projet Manouan/credit_scoring_project/mlruns/281212314307424688/de95b6926f09452b9a1227e6243cb963/artifacts
+end_time: 1776247303044
+entry_point_name: ''
+experiment_id: '281212314307424688'
+lifecycle_stage: active
+run_id: de95b6926f09452b9a1227e6243cb963
+run_name: Dummy Classifier
+run_uuid: de95b6926f09452b9a1227e6243cb963
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776247302469
+status: 3
+tags: []
+user_id: HP

@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/HP/Desktop/Dossier bureau/Cours/Projet Manouan/credit_scoring_project/mlruns/281212314307424688/a1ba9837f9b24074a60862e9e97bed57/artifacts
+end_time: 1776247298275
+entry_point_name: ''
+experiment_id: '281212314307424688'
+lifecycle_stage: active
+run_id: a1ba9837f9b24074a60862e9e97bed57
+run_name: Gradient Boosting Classifier
+run_uuid: a1ba9837f9b24074a60862e9e97bed57
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776247297716
+status: 3
+tags: []
+user_id: HP

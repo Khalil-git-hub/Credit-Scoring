@@ -1,0 +1,10 @@
+artifact_location: file:C:/Users/HP/Desktop/Dossier bureau/Cours/Projet Manouan/credit_scoring_project/mlruns/281212314307424688/models/m-dc8c553107944becb3e4154e15143efb/artifacts
+creation_timestamp: 1776188198139
+experiment_id: '281212314307424688'
+last_updated_timestamp: 1776188207513
+model_id: m-dc8c553107944becb3e4154e15143efb
+model_type: null
+name: Random_Forest
+source_run_id: fa5a4c80c9574b6c9dabd9926de30899
+status: 2
+status_message: null

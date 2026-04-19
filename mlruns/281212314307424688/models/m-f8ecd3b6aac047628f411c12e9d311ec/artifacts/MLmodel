@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/HP/Desktop/Dossier bureau/Cours/Projet Manouan/credit_scoring_project/mlruns/281212314307424688/models/m-f8ecd3b6aac047628f411c12e9d311ec/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.14
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.4.2
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-f8ecd3b6aac047628f411c12e9d311ec
+model_size_bytes: 387978
+model_uuid: m-f8ecd3b6aac047628f411c12e9d311ec
+prompts: null
+run_id: 5a9ef7933115496682fff69c0a74faba
+utc_time_created: '2026-04-14 17:36:10.321240'

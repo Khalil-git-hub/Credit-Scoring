@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/HP/Desktop/Dossier bureau/Cours/Projet Manouan/credit_scoring_project/mlruns/281212314307424688/e57297c9f79146bc94c244a7519806c9/artifacts
+end_time: 1776247303720
+entry_point_name: ''
+experiment_id: '281212314307424688'
+lifecycle_stage: active
+run_id: e57297c9f79146bc94c244a7519806c9
+run_name: Decision Tree Classifier
+run_uuid: e57297c9f79146bc94c244a7519806c9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776247303280
+status: 3
+tags: []
+user_id: HP

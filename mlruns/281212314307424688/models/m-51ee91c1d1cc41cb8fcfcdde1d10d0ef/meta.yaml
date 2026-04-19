@@ -1,0 +1,10 @@
+artifact_location: file:C:/Users/HP/Desktop/Dossier bureau/Cours/Projet Manouan/credit_scoring_project/mlruns/281212314307424688/models/m-51ee91c1d1cc41cb8fcfcdde1d10d0ef/artifacts
+creation_timestamp: 1776182038483
+experiment_id: '281212314307424688'
+last_updated_timestamp: 1776182051121
+model_id: m-51ee91c1d1cc41cb8fcfcdde1d10d0ef
+model_type: null
+name: KNN
+source_run_id: 770d4b4dee30444486427295a386f24e
+status: 2
+status_message: null

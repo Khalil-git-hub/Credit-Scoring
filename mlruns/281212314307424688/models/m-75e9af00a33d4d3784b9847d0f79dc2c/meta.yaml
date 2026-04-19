@@ -1,0 +1,10 @@
+artifact_location: file:C:/Users/HP/Desktop/Dossier bureau/Cours/Projet Manouan/credit_scoring_project/mlruns/281212314307424688/models/m-75e9af00a33d4d3784b9847d0f79dc2c/artifacts
+creation_timestamp: 1776182051424
+experiment_id: '281212314307424688'
+last_updated_timestamp: 1776182059162
+model_id: m-75e9af00a33d4d3784b9847d0f79dc2c
+model_type: null
+name: Decision_Tree
+source_run_id: 0a6fa7eebcaa45609996347d88c26481
+status: 2
+status_message: null

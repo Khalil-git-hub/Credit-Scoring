@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/HP/Desktop/Dossier bureau/Cours/Projet Manouan/credit_scoring_project/mlruns/281212314307424688/6c4e80fe10cf4d1c836f6d7b2aad4600/artifacts
+end_time: 1776189321927
+entry_point_name: ''
+experiment_id: '281212314307424688'
+lifecycle_stage: active
+run_id: 6c4e80fe10cf4d1c836f6d7b2aad4600
+run_name: Linear Discriminant Analysis
+run_uuid: 6c4e80fe10cf4d1c836f6d7b2aad4600
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776189321531
+status: 3
+tags: []
+user_id: HP

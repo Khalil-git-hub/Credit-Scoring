@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/HP/Desktop/Dossier bureau/Cours/Projet Manouan/credit_scoring_project/mlruns/281212314307424688/76a4a761cd1e45d9a6259a43dca3a79a/artifacts
+end_time: 1776247296709
+entry_point_name: ''
+experiment_id: '281212314307424688'
+lifecycle_stage: active
+run_id: 76a4a761cd1e45d9a6259a43dca3a79a
+run_name: Ridge Classifier
+run_uuid: 76a4a761cd1e45d9a6259a43dca3a79a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776247296263
+status: 3
+tags: []
+user_id: HP

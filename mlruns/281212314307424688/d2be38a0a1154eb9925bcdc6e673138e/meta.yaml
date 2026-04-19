@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/HP/Desktop/Dossier bureau/Cours/Projet Manouan/credit_scoring_project/mlruns/281212314307424688/d2be38a0a1154eb9925bcdc6e673138e/artifacts
+end_time: 1776189088059
+entry_point_name: ''
+experiment_id: '281212314307424688'
+lifecycle_stage: active
+run_id: d2be38a0a1154eb9925bcdc6e673138e
+run_name: KNN
+run_uuid: d2be38a0a1154eb9925bcdc6e673138e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776189087090
+status: 4
+tags: []
+user_id: HP

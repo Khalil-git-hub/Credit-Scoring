@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/HP/Desktop/Dossier bureau/Cours/Projet Manouan/credit_scoring_project/mlruns/281212314307424688/b960595224254806ba57aa4eaa5ca8f7/artifacts
+end_time: 1776189454979
+entry_point_name: ''
+experiment_id: '281212314307424688'
+lifecycle_stage: active
+run_id: b960595224254806ba57aa4eaa5ca8f7
+run_name: Extra Trees Classifier
+run_uuid: b960595224254806ba57aa4eaa5ca8f7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776189454241
+status: 3
+tags: []
+user_id: HP

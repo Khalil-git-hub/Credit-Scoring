@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/HP/Desktop/Dossier bureau/Cours/Projet Manouan/credit_scoring_project/mlruns/281212314307424688/b0f60e336e8342ada7794ac27ce8f5fa/artifacts
+end_time: 1776189332230
+entry_point_name: ''
+experiment_id: '281212314307424688'
+lifecycle_stage: active
+run_id: b0f60e336e8342ada7794ac27ce8f5fa
+run_name: K Neighbors Classifier
+run_uuid: b0f60e336e8342ada7794ac27ce8f5fa
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776189331542
+status: 3
+tags: []
+user_id: HP

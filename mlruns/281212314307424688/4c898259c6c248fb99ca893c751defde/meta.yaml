@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/HP/Desktop/Dossier bureau/Cours/Projet Manouan/credit_scoring_project/mlruns/281212314307424688/4c898259c6c248fb99ca893c751defde/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '281212314307424688'
+lifecycle_stage: active
+run_id: 4c898259c6c248fb99ca893c751defde
+run_name: Session Initialized ec74
+run_uuid: 4c898259c6c248fb99ca893c751defde
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776189412814
+status: 1
+tags: []
+user_id: HP

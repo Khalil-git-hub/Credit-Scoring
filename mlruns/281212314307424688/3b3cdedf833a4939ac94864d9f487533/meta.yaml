@@ -1,0 +1,15 @@
+artifact_uri: file:C:/Users/HP/Desktop/Dossier bureau/Cours/Projet Manouan/credit_scoring_project/mlruns/281212314307424688/3b3cdedf833a4939ac94864d9f487533/artifacts
+end_time: 1776189320429
+entry_point_name: ''
+experiment_id: '281212314307424688'
+lifecycle_stage: active
+run_id: 3b3cdedf833a4939ac94864d9f487533
+run_name: Logistic Regression
+run_uuid: 3b3cdedf833a4939ac94864d9f487533
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776189316837
+status: 3
+tags: []
+user_id: HP
